@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(pip --version)",
+      "Bash(python -c \"import ripser; print\\('ripser ok'\\)\")",
+      "Bash(python -c \"import persim; print\\('persim ok'\\)\")",
+      "Bash(python -c \"import gudhi; print\\('gudhi ok'\\)\")",
+      "Bash(python -c \"import trimesh; print\\('trimesh ok'\\)\")",
+      "Bash(python -c \"import numpy; print\\('numpy ok'\\)\")",
+      "Bash(pip install *)",
+      "Bash(python -c \"import ripser, persim, gudhi, trimesh, numpy, matplotlib; print\\('all ok'\\)\")",
+      "Bash(python src/data_generators.py)",
+      "Bash(python -c ' *)",
+      "Bash(python src/test_cases.py)"
+    ]
+  }
+}
